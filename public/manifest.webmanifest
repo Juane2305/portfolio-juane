@@ -1,11 +1,11 @@
 {
-  "name": "Juane Elizondo — Desarrollador Front End",
+  "name": "Juane Elizondo — Desarrollador Full Stack",
   "short_name": "Juane Elizondo",
   "start_url": "/",
   "display": "standalone",
   "background_color": "#FBFBFA",
   "theme_color": "#C4531C",
-  "description": "Portfolio de Juane Elizondo — Desarrollador Front End.",
+  "description": "Portfolio de Juane Elizondo — Desarrollador Full Stack.",
   "icons": [
     {
       "src": "/favicon.svg",

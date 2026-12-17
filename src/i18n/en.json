@@ -1,7 +1,7 @@
 {
   "meta": {
-    "title": "Juane Elizondo — Front End Developer",
-    "description": "Front end developer based in Mendoza, Argentina. Co-founder of Hornero Digital, building my own products: Evalene and Sendo."
+    "title": "Juane Elizondo — Full Stack Developer",
+    "description": "Full stack developer based in Mendoza, Argentina. React, TypeScript, Node.js and PostgreSQL. Founder of Evalene, a SaaS in production."
   },
   "nav": {
     "logo": "Juane Elizondo",
@@ -17,7 +17,7 @@
   },
   "hero": {
     "headlineBefore": "Hi, I'm Juane",
-    "headlineAfter": "A front end focused developer based in Mendoza. I co-founded Hornero Digital and build my own products.",
+    "headlineAfter": "A full stack developer based in Mendoza. I build my own products and run them in production.",
     "available": "Available for projects",
     "linkedin": "LinkedIn ↗",
     "github": "GitHub ↗",
@@ -42,12 +42,15 @@
       },
       "about": [
         "Evalene exists to simplify the day-to-day of a medical practice. The schedule, each patient's record and clinical notes live together in a calm interface, built to be used between sessions.",
-        "I designed and built the whole product, from idea to production."
+        "I designed and built the whole product, from idea to production: React and TypeScript on the front end, and Node.js, Express and Prisma on PostgreSQL behind it."
       ],
       "did": [
         "Scheduling and appointment management",
         "WhatsApp and email reminders",
-        "Patient records and clinical notes"
+        "Patient records and clinical notes",
+        "MercadoPago payments, with an account per clinic",
+        "AI summaries to support clinical notes",
+        "Clinic plan with roles and audit logging"
       ],
       "previewCaption": "Tuesday 14th · 3 appointments",
       "previewAppt1Name": "Paula G.",
@@ -138,19 +141,21 @@
       },
       { "text": "every day.", "accent": true }
     ],
-    "prose": "I work with React, Tailwind and TypeScript on the front end, and with Java, Spring Boot and Supabase on the server side. Before that, I worked as a contractor on projects in tourism, insurance, fitness, rentals and sales.",
+    "prose": "I work with React, TypeScript and Tailwind on the front end, and with Node.js, Express, Prisma and PostgreSQL on the server side. I also use Python in my day job, and I have worked with Java and Spring Boot. As a freelancer, I built projects in tourism, insurance and fitness.",
     "rows": [
-      { "year": "Now", "label": "Co-founder", "sub": "Hornero Digital" },
-      { "year": "Now", "label": "Own product", "sub": "Evalene" },
-      { "year": "Now", "label": "Contract developer", "sub": "Sendo" },
-      { "year": "Before", "label": "Front End Developer", "sub": "Contractor" }
+      { "year": "2025 – Now", "label": "Founder, own product", "sub": "Evalene" },
+      { "year": "2026 – Now", "label": "Software Developer", "sub": "Saldaña Materiales" },
+      { "year": "2025 – Now", "label": "Contract developer", "sub": "Sendo" },
+      { "year": "2026 – Now", "label": "Co-founder", "sub": "Hornero Digital" },
+      { "year": "2025 – 2026", "label": "Front End Developer", "sub": "AlquilUp" },
+      { "year": "2022 – 2026", "label": "Web Developer", "sub": "Freelance" }
     ]
   },
   "education": {
     "heading": "Education",
     "rows": [
       {
-        "year": "2022 – 2024",
+        "year": "2021 – 2024",
         "title": "Certified Tech Developer",
         "sub": "Digital House",
         "certLinks": [{ "label": "Certificate ↗", "href": "/DigitalHouse.pdf" }]
@@ -186,7 +191,7 @@
     "email": "juane.elizondo23@gmail.com",
     "copyDone": "Copied to clipboard",
     "whatsapp": "WhatsApp ↗",
-    "whatsappHref": "https://wa.me/542612404253"
+    "whatsappHref": "https://wa.me/5492612404253"
   },
   "footer": {
     "rights": "© 2026 Juane Elizondo",
