@@ -1,7 +1,7 @@
 {
   "meta": {
-    "title": "Juane Elizondo — Desarrollador Front End",
-    "description": "Desarrollador front end en Mendoza, Argentina. Cofundé Hornero Digital y construyo mis propios productos: Evalene y Sendo."
+    "title": "Juane Elizondo — Desarrollador Full Stack",
+    "description": "Desarrollador full stack en Mendoza, Argentina. React, TypeScript, Node.js y PostgreSQL. Creé Evalene, un SaaS en producción."
   },
   "nav": {
     "logo": "Juane Elizondo",
@@ -17,7 +17,7 @@
   },
   "hero": {
     "headlineBefore": "Hola, soy Juane",
-    "headlineAfter": "Desarrollador con foco en front end, en Mendoza. Cofundé Hornero Digital y construyo mis propios productos.",
+    "headlineAfter": "Desarrollador full stack, en Mendoza. Construyo mis propios productos y los mantengo en producción.",
     "available": "Disponible para proyectos",
     "linkedin": "LinkedIn ↗",
     "github": "GitHub ↗",
@@ -42,12 +42,15 @@
       },
       "about": [
         "Evalene nace para simplificar el día a día de un consultorio. La agenda, la ficha de cada paciente y las notas clínicas conviven en una interfaz tranquila, pensada para usarse entre sesión y sesión.",
-        "Diseñé y construí el producto completo, de la idea a producción."
+        "Diseñé y construí el producto completo, de la idea a producción: React y TypeScript en el front end, y Node.js, Express y Prisma sobre PostgreSQL detrás."
       ],
       "did": [
         "Agenda y gestión de turnos",
         "Recordatorios por WhatsApp y email",
-        "Fichas de pacientes y notas clínicas"
+        "Fichas de pacientes y notas clínicas",
+        "Cobros con MercadoPago, con una cuenta por clínica",
+        "Resúmenes con IA para apoyar las notas clínicas",
+        "Plan para clínicas con roles y registro de auditoría"
       ],
       "previewCaption": "Martes 14 · 3 turnos",
       "previewAppt1Name": "Paula G.",
@@ -138,19 +141,21 @@
       },
       { "text": "todos los días.", "accent": true }
     ],
-    "prose": "Trabajo con React, Tailwind y TypeScript en el front, y con Java, Spring Boot y Supabase del lado del servidor. Antes trabajé como contratista en proyectos de turismo, seguros, fitness, alquileres y ventas.",
+    "prose": "Trabajo con React, TypeScript y Tailwind en el front, y con Node.js, Express, Prisma y PostgreSQL del lado del servidor. También uso Python en mi trabajo diario y trabajé con Java y Spring Boot. Como freelance hice proyectos de turismo, seguros y fitness.",
     "rows": [
-      { "year": "Actual", "label": "Cofundador", "sub": "Hornero Digital" },
-      { "year": "Actual", "label": "Producto propio", "sub": "Evalene" },
-      { "year": "Actual", "label": "Desarrollador por contrato", "sub": "Sendo" },
-      { "year": "Antes", "label": "Desarrollador Front End", "sub": "Contratista" }
+      { "year": "2025 – hoy", "label": "Fundador, producto propio", "sub": "Evalene" },
+      { "year": "2026 – hoy", "label": "Desarrollador de software", "sub": "Saldaña Materiales" },
+      { "year": "2025 – hoy", "label": "Desarrollador por contrato", "sub": "Sendo" },
+      { "year": "2026 – hoy", "label": "Cofundador", "sub": "Hornero Digital" },
+      { "year": "2025 – 2026", "label": "Desarrollador Front End", "sub": "AlquilUp" },
+      { "year": "2022 – 2026", "label": "Desarrollador web", "sub": "Freelance" }
     ]
   },
   "education": {
     "heading": "Formación",
     "rows": [
       {
-        "year": "2022 – 2024",
+        "year": "2021 – 2024",
         "title": "Certified Tech Developer",
         "sub": "Digital House",
         "certLinks": [{ "label": "Certificado ↗", "href": "/DigitalHouse.pdf" }]
@@ -162,8 +167,8 @@
         "certLinks": [{ "label": "Certificado ↗", "href": "/HENRY.pdf" }]
       },
       {
-        "year": "2024",
-        "title": "Inglés (B2)",
+        "year": "2023",
+        "title": "Inglés (C2)",
         "sub": "EF SET",
         "certLinks": [
           { "label": "Certificado ↗", "href": "/EFSETCertificate.pdf" }
@@ -186,7 +191,7 @@
     "email": "juane.elizondo23@gmail.com",
     "copyDone": "Copiado al portapapeles",
     "whatsapp": "WhatsApp ↗",
-    "whatsappHref": "https://wa.me/542612404253"
+    "whatsappHref": "https://wa.me/5492612404253"
   },
   "footer": {
     "rights": "© 2026 Juane Elizondo",
